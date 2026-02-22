@@ -1,0 +1,302 @@
+ExeStack:
+Ref(int) v 
+new(v, 20) 
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+print(rH(v)); 
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+print(rH(v));
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+print(rH(v));
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+wH(v, 30) 
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+wH(v, 30)
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+wH(v, 30)
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=30}
+--------------------------------------
+
+
+ExeStack:
+print(rH(v) + 5);
+
+SymTable:
+{v=(1,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{v=(1,int)}
+Output:
+[20, 35]
+FileTable:
+
+Heap:
+{1=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{v=(1,int)}
+Output:
+[20, 35]
+FileTable:
+
+Heap:
+{1=30}
+--------------------------------------
+
+

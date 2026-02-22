@@ -1,0 +1,78 @@
+ExeStack:
+   int v 
+v = 5 ; 
+print(v > 3);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int v
+   v = 5 ; 
+print(v > 3);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   v = 5 ; 
+print(v > 3);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   v = 5 ;
+   print(v > 3);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   print(v > 3);
+
+SymTable:
+{v=5}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   [empty]
+
+SymTable:
+{v=5}
+Output:
+[true]
+FileTable:
+
+--------------------------------------
+
+

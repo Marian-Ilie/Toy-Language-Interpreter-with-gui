@@ -1,0 +1,306 @@
+PrgState id=4
+ExeStack:
+int a 
+a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+int a
+a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+int a
+a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+a = 2 + 3 * 5 ;
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+a = 2 + 3 * 5 ;
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+int b
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+int b
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+b = a - 4 / 2 + 7 ;
+print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+b = a - 4 / 2 + 7 ;
+print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+print(b);
+
+SymTable:
+{a=17, b=22}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+print(b);
+
+SymTable:
+{a=17, b=22}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=4
+ExeStack:
+[empty]
+
+SymTable:
+{a=17, b=22}
+Output:
+[22]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+

@@ -1,0 +1,2004 @@
+PrgState id=1
+ExeStack:
+String varf 
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ;
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ;
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf)
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf)
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+[empty]
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf 
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ;
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ;
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf)
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf)
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+[empty]
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf 
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+String varf
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ; 
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ;
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+varf = test.in ;
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf) 
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf)
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+openRFile(varf)
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc 
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+int varc
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=0}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc) 
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+readFile(varf, varc)
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=15}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc); 
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+print(varc);
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+closeRFile(varf)
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+test.in
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=1
+ExeStack:
+[empty]
+
+SymTable:
+{varf=test.in, varc=50}
+Output:
+[15, 50]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+

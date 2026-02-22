@@ -1,0 +1,338 @@
+PrgState id=5
+ExeStack:
+bool a 
+a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+bool a
+a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+bool a
+a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+a = false ;
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+a = false ;
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+int v
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+int v
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+if(a){v = 2 ;}else{v = 3 ;}
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+if(a){v = 2 ;}else{v = 3 ;}
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+v = 3 ;
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+v = 3 ;
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+print(v);
+
+SymTable:
+{a=false, v=3}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+print(v);
+
+SymTable:
+{a=false, v=3}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=5
+ExeStack:
+[empty]
+
+SymTable:
+{a=false, v=3}
+Output:
+[3]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+

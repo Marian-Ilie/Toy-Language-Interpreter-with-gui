@@ -1,0 +1,280 @@
+ExeStack:
+   int a 
+a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int a
+   a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = 2 + 3 * 5 ;
+   int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int b
+   b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   b = a - 4 / 2 + 7 ;
+   print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   print(b);
+
+SymTable:
+{a=17, b=22}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   [empty]
+
+SymTable:
+{a=17, b=22}
+Output:
+[22]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int a 
+a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int a
+   a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = 2 + 3 * 5 ; 
+int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = 2 + 3 * 5 ;
+   int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int b 
+b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int b
+   b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   b = a - 4 / 2 + 7 ; 
+print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   b = a - 4 / 2 + 7 ;
+   print(b);
+
+SymTable:
+{a=17, b=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   print(b);
+
+SymTable:
+{a=17, b=22}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   [empty]
+
+SymTable:
+{a=17, b=22}
+Output:
+[22]
+FileTable:
+
+--------------------------------------
+
+

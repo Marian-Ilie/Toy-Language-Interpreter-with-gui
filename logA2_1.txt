@@ -1,0 +1,78 @@
+ExeStack:
+   int v 
+v = 2 ; 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int v
+   v = 2 ; 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   v = 2 ; 
+print(v);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   v = 2 ;
+   print(v);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   print(v);
+
+SymTable:
+{v=2}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   [empty]
+
+SymTable:
+{v=2}
+Output:
+[2]
+FileTable:
+
+--------------------------------------
+
+

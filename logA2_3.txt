@@ -1,0 +1,306 @@
+ExeStack:
+   bool a 
+a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   bool a
+   a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = false ;
+   int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int v
+   if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   if(a){v = 2 ;}else{v = 3 ;}
+   print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   v = 3 ;
+   print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   print(v);
+
+SymTable:
+{a=false, v=3}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   [empty]
+
+SymTable:
+{a=false, v=3}
+Output:
+[3]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   bool a 
+a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   bool a
+   a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = false ; 
+int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   a = false ;
+   int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int v 
+if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   int v
+   if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   if(a){v = 2 ;}else{v = 3 ;} 
+print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   if(a){v = 2 ;}else{v = 3 ;}
+   print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   v = 3 ;
+   print(v);
+
+SymTable:
+{a=false, v=0}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   print(v);
+
+SymTable:
+{a=false, v=3}
+Output:
+[]
+FileTable:
+
+--------------------------------------
+
+
+ExeStack:
+   [empty]
+
+SymTable:
+{a=false, v=3}
+Output:
+[3]
+FileTable:
+
+--------------------------------------
+
+

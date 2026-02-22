@@ -1,0 +1,194 @@
+PrgState id=3
+ExeStack:
+int v 
+v = 2 ; 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+int v
+v = 2 ; 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+int v 
+v = 2 ; 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+int v
+v = 2 ; 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+int v
+v = 2 ; 
+print(v);
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+v = 2 ; 
+print(v);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+v = 2 ; 
+print(v);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+v = 2 ;
+print(v);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+v = 2 ;
+print(v);
+
+SymTable:
+{v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+print(v);
+
+SymTable:
+{v=2}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+print(v);
+
+SymTable:
+{v=2}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=3
+ExeStack:
+[empty]
+
+SymTable:
+{v=2}
+Output:
+[2]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+

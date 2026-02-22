@@ -1,0 +1,1373 @@
+PrgState id=12
+ExeStack:
+Ref(int) a 
+new(a, 20) 
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+Ref(int) a
+new(a, 20) 
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+Ref(int) a
+new(a, 20) 
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+new(a, 20) 
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{a=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+new(a, 20) 
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{a=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+new(a, 20)
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{a=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+new(a, 20)
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{a=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)} 
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)}
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+for(v=0; v<3; v=v + 1) {fork(print(v); 
+v = v * rH(a) ;)}
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+int v 
+v = 0 ; 
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+int v 
+v = 0 ; 
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+int v
+v = 0 ; 
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+int v
+v = 0 ; 
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = 0 ; 
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = 0 ; 
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = 0 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = 0 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;)
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;)
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=18
+ExeStack:
+print(v); 
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=18
+ExeStack:
+print(v); 
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=18
+ExeStack:
+print(v);
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=18
+ExeStack:
+print(v);
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=18
+ExeStack:
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=18
+ExeStack:
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;)
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=18
+ExeStack:
+[empty]
+
+SymTable:
+{a=(1,int), v=0}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;)
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=19
+ExeStack:
+print(v); 
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=19
+ExeStack:
+print(v); 
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=19
+ExeStack:
+print(v);
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=19
+ExeStack:
+print(v);
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=19
+ExeStack:
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=19
+ExeStack:
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=1}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;)
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=19
+ExeStack:
+[empty]
+
+SymTable:
+{a=(1,int), v=20}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+fork(print(v); 
+v = v * rH(a) ;)
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=20
+ExeStack:
+print(v); 
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+v = v + 1 ;
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=20
+ExeStack:
+print(v); 
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=3}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=20
+ExeStack:
+print(v);
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+while(v < 3) fork(print(v); 
+v = v * rH(a) ;) 
+v = v + 1 ;
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=3}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=20
+ExeStack:
+print(v);
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=3}
+Output:
+[0, 1, 2]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=20
+ExeStack:
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1, 2]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+print(rH(a));
+
+SymTable:
+{a=(1,int), v=3}
+Output:
+[0, 1, 2]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=20
+ExeStack:
+v = v * rH(a) ;
+
+SymTable:
+{a=(1,int), v=2}
+Output:
+[0, 1, 2]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=12
+ExeStack:
+[empty]
+
+SymTable:
+{a=(1,int), v=3}
+Output:
+[0, 1, 2, 20]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+
+PrgState id=20
+ExeStack:
+[empty]
+
+SymTable:
+{a=(1,int), v=40}
+Output:
+[0, 1, 2, 20]
+FileTable:
+
+Heap:
+{1=20}
+LockTable:
+{}
+--------------------------------------
+
+

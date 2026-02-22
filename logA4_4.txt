@@ -1,0 +1,1516 @@
+ExeStack:
+Ref(int) v 
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v 
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v 
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+ExeStack:
+[empty]
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+Ref(int) v 
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+Ref(int) v
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 20) 
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 20)
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(0,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+Ref(Ref(int)) a 
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+Ref(Ref(int)) a
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(a, v) 
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(a, v)
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(0,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 30) 
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+new(v, 30)
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(1,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int)}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+print(rH(rH(a)));
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
+PrgState id=9
+ExeStack:
+[empty]
+
+SymTable:
+{a=(2,Ref(int)), v=(3,int)}
+Output:
+[20]
+FileTable:
+
+Heap:
+{1=20, 2=(1,int), 3=30}
+--------------------------------------
+
+
